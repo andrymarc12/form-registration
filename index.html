@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/style.css">
+  <title>Form Registration</title>
+</head>
+<body>
+  <div class="form-container">
+    <h2>FORM REGISTRATION</h2>
+    <form id="registrationForm" novalidate>
+      <div class="form-group">
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" name="firstName" placeholder="Enter first name" required>
+        <div class="error-message" id="firstNameError">First name is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="middleName">Middle Name</label>
+        <input type="text" id="middleName" name="middleName" placeholder="Enter middle name">
+        <div class="error-message" id="middleNameError">Middle name is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" name="lastName" placeholder="Enter last name" required>
+        <div class="error-message" id="lastNameError">Last name is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="suffix">Suffix <span class="optional">(optional)</span>:</label>
+        <input type="text" id="suffix" name="suffix" placeholder="e.g., Jr., III">
+      </div>
+
+      <div class="form-group">
+        <label for="batch">Batch</label>
+        <input type="text" id="batch" name="batch">
+        <div class="error-message" id="batchError">Batch is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="technology">Technology</label>
+        <select id="technology" name="technology">
+          <option disabled selected>Select Technology</option>
+          <option value="Computer Engineering">Diploma in Computer Engineering</option>
+          <option value="Electrical Engineering">Diploma in Electrical Engineering</option>
+          <option value="Electronics Engineering">Diploma in Electronics Engineering</option>
+          <option value="Mechanical Engineering">Diploma in Mechanical Engineering</option>
+        </select>
+        <div class="error-message" id="technologyError">Technology is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="idNumber">ID Number</label>
+        <input type="text" id="idNumber" name="idNumber" placeholder="20XX-XX-XXX" required>
+        <div class="error-message" id="idNumberError">ID number is required.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="contact">Contact Number</label>
+        <input type="tel" id="contact" name="contact" placeholder="09XXXXXXXXX" required>
+        <div class="error-message" id="contactError">Contact number must be 11 digits.</div>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+    <div class="success-message" id="successMessage">
+      ✅ Registration Successful!
+    </div>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>
